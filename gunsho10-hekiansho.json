@@ -4,7 +4,12 @@
  "repo": "kumoi-no-fumigura/hekiansho",
  "yomi": "へきあんしょう",
  "category": "注釈",
- "description": null,
+ "description": {
+  "kind": "注釈（三代集）",
+  "era": "嘉禄2年（1226）8月",
+  "author": "藤原定家",
+  "desc": "藤原定家が古今・後撰・拾遺の三代集の難語を取り上げて解いた注釈書。奥書に、子孫の教えとして記し他見を禁じたとある。"
+ },
  "editions": [
   {
    "pid": "1879527",
@@ -220,6 +225,6 @@
   "poems": 0,
   "editions": 1,
   "updated": "2026-10-30",
-  "updated_at": "2026-10-30T00:05:03+09:00"
+  "updated_at": "2026-10-30T08:19:37+09:00"
  }
 }
